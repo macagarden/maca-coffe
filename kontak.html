@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Macca</title>
+
+  <!-- BOOTSTRAP CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    .navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+body{
+  padding-top: 56px; /* tinggi navbar */
+}
+  </style>
+</head>
+<body class="m-0 p-0">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <div class="container-fluid">
+    <div>
+      <a class="navbar-brand fs-3 fw-bold" href="#">Macca</a>
+    </div>
+    <!--biar nempel ke kanan-->
+    <div  class="d-flex flex-row-reverse"> 
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="galeri.html">Galeri</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Selanjutnya
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="lokasi.html">Lokasi</a></li>
+              <li><a class="dropdown-item" href="kontak.html">Kontak</a></li>
+              <li><a class="dropdown-item" href="artikel.html">Artikel </a></li>
+               <li><a class="dropdown-item" href="reting.html">Rating </a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<!--navbar-->
+
+
+<!-- CONTACT SECTION -->
+<div class="container-fluid pt-5  ">
+  <div class="container">
+
+    <!-- TITLE -->
+    <div class=" d-flex align-items-center justify-content-center p-5" data-aos="fade-down">
+      <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Contact Us</h4>
+      
+    </div>
+     <div class="mb-5 d-flex align-items-center justify-content-center" data-aos="fade-up">
+      
+      <h1 class="display-4">Feel Free To Contact</h1>
+    </div>
+
+    <!-- INFO -->
+    <div class="row text-center mb-4">
+      <div class="col-md-4" data-aos="fade-right">
+        <h4>Address</h4>
+        <p>Bekasi, Tambun Selatan</p>
+      </div>
+      <div class="col-md-4" data-aos="fade-down">
+        <h4>Phone</h4>
+        <p>08952637383</p>
+      </div>
+      <div class="col-md-4" data-aos="fade-left">
+        <h4>Email</h4>
+        <p>lexa@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <!-- ALERT -->
+        <div id="alertSuccess" class="alert alert-success d-none" role="alert">
+          ✅ Pesan berhasil dikirim!
+        </div>
+
+        <form id="contactForm">
+          <input type="text" class="form-control mb-3 p-3" data-aos="fade-right" placeholder="Your Name" required>
+          <input type="email" class="form-control mb-3 p-3" data-aos="fade-left" placeholder="Your Email" required>
+          <input type="text" class="form-control mb-3 p-3" data-aos="fade-right" placeholder="Subject" required>
+          <textarea class="form-control mb-3 p-3" rows="5" data-aos="fade-left" placeholder="Message" required></textarea>
+
+          <button type="submit" class="btn btn-primary w-100 py-3" data-aos="fade-up">
+            Send Message
+          </button>
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- CONTACT END -->
+
+
+ <!--footer-->
+    <footer class="bg-black text-light pt-4 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">CoffeeShop</h5>
+        <p class="small text-secondary">
+          Menyajikan kopi terbaik dengan cita rasa khas dan kualitas premium.
+        </p>
+      </div>
+
+      
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Open</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-secondary">senin-kamis 08.00-12.00</a></li>
+          <li><a href="#" class="text-decoration-none text-secondary">jumat-minggu 13.00-03.00</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Kontak</h6>
+        <p class="small text-secondary mb-1">Alexa Pasha Danendra</p>
+         <p class="small text-secondary mb-1">NIM:2025230008</p>
+        <p class="small text-secondary mb-1">📍 Bekasi, Tambun Selatan</p>
+        <p class="small text-secondary mb-1">📞 0812-7139-4135</p>
+        <p class="small text-secondary">✉ info@coffeeshop.com</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center pb-3 small text-secondary">
+      © 2026 maca coffe shop. selamat menikmati.
+    </div>
+  </div>
+  
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    once:true,
+    duration:2000,
+  });
+</script>
+
+<!-- ALERT SCRIPT -->
+<script>
+  const form = document.getElementById("contactForm");
+  const alertBox = document.getElementById("alertSuccess");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    alertBox.classList.remove("d-none");
+    form.reset();
+
+    setTimeout(() => {
+      alertBox.classList.add("d-none");
+    }, 3000);
+  });
+</script>
+
+</body>
+</html>

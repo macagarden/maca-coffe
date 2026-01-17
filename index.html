@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>maca coffe | Home</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+
+  .navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+body{
+  padding-top: 56px; /* tinggi navbar */
+}
+/* GLOBAL RESPONSIVE */
+img, iframe, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* HERO CAROUSEL */
+.hero-carousel .carousel-item {
+  height: 100vh;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-carousel .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+/* PROMO */
+.promo-images {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* VIDEO */
+.container1 {
+  background-color: black;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .promo-images {
+    flex-direction: column;
+    align-items: center;
+  }
+
+}
+</style>
+</head>
+
+<body style="background-color: whitesmoke;">
+
+<!-- ================= NAVBAR (TIDAK DIUBAH) ================= -->
+<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <div class="container-fluid">
+    <div>
+      <a class="navbar-brand fs-3 fw-bold" href="#">Macca</a>
+    </div>
+
+    <div class="d-flex flex-row-reverse"> 
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Selanjutnya</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="lokasi.html">Lokasi</a></li>
+              <li><a class="dropdown-item" href="kontak.html">Kontak</a></li>
+              <li><a class="dropdown-item" href="artikel.html">Artikel</a></li>
+              <li><a class="dropdown-item" href="reting.html">Rating</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- ================= END NAVBAR ================= -->
+
+
+<div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+
+  <!-- SLIDE 1 -->
+  <div class="carousel-inner">
+    <div class="carousel-item active" style="background-image:url('kuopi1.jpg');">
+      <div class="overlay"></div>
+
+      <div class="container h-100 d-flex align-items-center justify-content-center text-center">
+        <div class="hero-content">
+          <h1>ALEXA PASHA DANENDRA</h1>
+          <h1>2025230008</h1>
+          <div class="mx-auto my-3" style="width:80px;height:3px;background:#0d6efd;"></div>
+          <p>
+            cari cita rasamu di sini
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="carousel-item" style="background-image:url('kuopi2.2.jpg');">
+      <div class="overlay"></div>
+
+      <div class="container h-100 d-flex align-items-center justify-content-center text-center">
+        <div class="hero-content">
+          <h1>maca coffe</h1>
+          <div class="mx-auto my-3" style="width:80px;height:3px;background:#0d6efd;"></div>
+          <p>
+            kami akan memberi kenyaman kepada anda
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTROLS -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<!-- END HERO -->
+
+    <!-- Carousel End -->
+
+<!-- HERO CONTENT -->
+<div class="container my-5" data-aos="fade-right">
+  <div class="row align-items-center">
+    <div class="col-md-6 mb-3">
+      <img src="kuopi2.2.jpg" class="img-fluid rounded">
+    </div>
+    <div class="col-md-6">
+      <p>
+        <button class="btn btn-secondary mb-2" data-bs-toggle="tooltip" title="ingat macca coffee">
+          Coffee shop
+        </button>
+        merupakan tempat yang tidak hanya berfungsi sebagai penyedia minuman kopi, tetapi juga sebagai ruang berkumpul, bekerja, dan berinteraksi sosial. Seiring berkembangnya gaya hidup modern, coffee shop menjadi bagian penting dari keseharian masyarakat, terutama bagi kalangan muda dan profesional.
+            Budaya minum kopi kini telah mengalami perubahan, dari sekadar kebutuhan menjadi sebuah pengalaman. Konsumen tidak hanya mencari cita rasa kopi yang berkualitas, tetapi juga suasana yang nyaman, pelayanan yang ramah, serta konsep tempat yang menarik. Hal inilah yang mendorong pertumbuhan coffee shop dengan berbagai konsep kreatif dan ciri khas masing-masing.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- PROMO -->
+<div class="promo container text-center my-5" id="promo" data-aos="fade-left">
+  <h3 class="mb-4">Promo Spesial</h3>
+  <div class="promo-images">
+    <img src="promo1.jpg" class="img-fluid rounded" data-aos="fade-down">
+    <img src="promo2.jpg" class="img-fluid rounded" data-aos="fade-up">
+    <img src="promo1.jpg" class="img-fluid rounded" data-aos="fade-down">
+    <img src="promo2.jpg" class="img-fluid rounded" data-aos="fade-up">
+  </div>
+</div>
+
+
+<!--collapse-->
+  <div class="d-flex flex-column align-items-center justify-content-center">
+
+    <button class="btn btn-primary mb-3"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#kodePromo"
+      aria-expanded="false"
+      aria-controls="kodePromo">
+      KODE UNIK PROMO
+    </button>
+
+    <div class="collapse" id="kodePromo">
+      <div class="card card-body text-center" style="width: 300px;">
+        <strong>nasihuy999</strong>
+      </div>
+    </div>
+
+  </div>
+<!-- VIDEO & AUDIO -->
+<div class="container1 my-5" data-aos="fade-up">
+  <div class="ratio ratio-16x9 mb-3">
+    <iframe src="https://www.youtube.com/embed/wFut2zYOT7k" allowfullscreen></iframe>
+  </div>
+
+  <audio controls class="w-100">
+    <source src="Gary B.B. Coleman - The Sky is Crying.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+ <!--footer-->
+    <footer class="bg-black text-light pt-4 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">CoffeeShop</h5>
+        <p class="small text-secondary">
+          Menyajikan kopi terbaik dengan cita rasa khas dan kualitas premium.
+        </p>
+      </div>
+
+      
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Open</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-secondary">senin-kamis 08.00-12.00</a></li>
+          <li><a href="#" class="text-decoration-none text-secondary">jumat-minggu 13.00-03.00</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Kontak</h6>
+        <p class="small text-secondary mb-1">Alexa Pasha Danendra</p>
+         <p class="small text-secondary mb-1">NIM:2025230008</p>
+        <p class="small text-secondary mb-1">📍 Bekasi, Tambun Selatan</p>
+        <p class="small text-secondary mb-1">📞 0812-7139-4135</p>
+        <p class="small text-secondary">✉ info@coffeeshop.com</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center pb-3 small text-secondary">
+      © 2026 maca coffe shop. selamat menikmati.
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    once:true,
+    duration:2000,
+  });
+</script>
+
+<script>
+document.querySelectorAll('[data-bs-toggle="tooltip"]')
+  .forEach(el => new bootstrap.Tooltip(el))
+</script>
+
+</body>
+</html>

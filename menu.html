@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | Macca</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+  .navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+body{
+  background-color: whitesmoke;
+  padding-top: 56px; /* tinggi navbar */
+}
+
+.card-product{
+  border: none;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(13,50,75,.08);
+  overflow: hidden;
+  position: relative;
+}
+
+.price{
+  font-weight: 700;
+  color: #0b5d86;
+}
+
+.contain{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px){
+  .contain{ margin-top: 20px; }
+  .list-group{ width: 100%!important; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <div class="container-fluid">
+    <div>
+      <a class="navbar-brand fs-3 fw-bold" href="#">Macca</a>
+    </div>
+    <!--biar nempel ke kanan-->
+    <div  class="d-flex flex-row-reverse"> 
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="galeri.html">Galeri</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Selanjutnya
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="lokasi.html">Lokasi</a></li>
+              <li><a class="dropdown-item" href="kontak.html">Kontak</a></li>
+              <li><a class="dropdown-item" href="artikel.html">Artikel </a></li>
+               <li><a class="dropdown-item" href="reting.html">Rating </a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<!--navbar-->
+<!-- TABLE -->
+<div class="container mt-4" data-aos="fade-right">
+  <h5 class="fw-bold mb-3">Ringkasan Menu</h5>
+  <div class="table-responsive">
+    <table class="table table-bordered align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>Menu</th>
+          <th>Panas</th>
+          <th>Dingin</th>
+          <th class="text-end">Size</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Americano</td>
+          <td>25k–30k</td>
+          <td>30k–35k</td>
+          <td class="text-end fw-bold">S / M</td>
+        </tr>
+        <tr>
+          <td>Chocolate</td>
+          <td>30k–35k</td>
+          <td>40k–45k</td>
+          <td class="text-end">M / L</td>
+        </tr>
+        <tr>
+          <td>Matcha</td>
+          <td>15k–20k</td>
+          <td>20k–30k</td>
+          <td class="text-end">M / L</td>
+        </tr>
+        <tr>
+          <td>Nasi Goreng</td>
+          <td colspan="2">–</td>
+          <td class="text-end fw-bold">60k</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- TOPPING -->
+<ul class="list-group w-50 w-md-25 mx-auto my-4" data-aos="fade-left">
+  <li class="list-group-item active text-center">Toping Tambahan</li>
+  <li class="list-group-item text-center">Keju Mozzarella 15k</li>
+  <li class="list-group-item text-center">Boba 5k</li>
+  <li class="list-group-item text-center">Mango Sundae 10k</li>
+  <li class="list-group-item text-center">Ekstra Coklat</li>
+</ul>
+
+<!-- PRODUCTS -->
+<div class="contain">
+  <main class="col-12 col-md-9">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+      <!-- CARD -->
+      <div class="col" data-aos="fade-down">
+        <div class="card card-product">
+          <span class="badge bg-success position-absolute top-0 end-0 m-2">BEST</span>
+          <img src="https://images.unsplash.com/photo-1669872484166-e11b9638b50e" class="card-img-top">
+          <div class="card-body">
+            <h5>Americano</h5>
+            <p class="small text-muted">Panas / Dingin</p>
+            <button class="btn btn-primary btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-product="Americano">Beli</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card card-product" data-aos="fade-up">
+          <span class="badge bg-success position-absolute top-0 end-0 m-2">BEST</span>
+          <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUQEhIVFRUVFRUVFhUVFRUVFhUWGBUXGBgXFRcYHSggGBslHxUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGxAQGi0lHyUtLS0vLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIANwA5QMBIgACEQEDEQH/xAAcAAAABwEBAAAAAAAAAAAAAAABAgMEBQYHAAj/xABCEAACAQIEAwYEAwcBBQkAAAABAgMAEQQSITEFBkETIlFhcYEykaGxB0LBFCNSYnLR8OEVJEOS8RYzRIKDorLS4v/EABkBAAMBAQEAAAAAAAAAAAAAAAECAwAEBf/EACgRAAICAgIBAwQCAwAAAAAAAAABAhEDEiExIhNBUQQyYYFCcZHB4f/aAAwDAQACEQMRAD8AxUCjZaLQ0owa1dai11YIa1dagrqxg1cKLQg1jBq6gvQ0AhgaNmpOuoUaxTNXZ6TrrVqDYsr0qHpuoo4pGgpiueu7Sk6A0KDYctQE0Wuo0A411dQgVjBbUQ0vaknFFMzEyaDNQMKC1OIGDUahjSl+zpW0FIb11GZaCiYb0IrrUYCmFC0NHy11qwQldaj5aELQNQQCjAUa1CBWsNBLUIFGy1K8scHOKxUWGF++3eI6IozOfkD9KFmoigKHLW58H4VhcTmvgY44oyY00Ku1tLsOlRvM3BeGRARyBos2gKqrFfe1/rS2NRj+Srl+HvI74+QO4KwA2LbGQj8iH7mrLwX8LsPPIrLjg0YYF48tpGTrlYHQ3sNutadjOEoiCBB2SIoCCM5coG1vOiBspXPP4fcPWANGy4aRdM4BMbHYKwH3rHOJ8MlgbJKtr6qw1Vx4q2xFXvjPOmIaZoVUGJXK5XTWQDSzX/Srhwvl6E4QrMjNBIC7RyG5iO94X3UigYwiuqyYvgMImZI5ZXjB0JiyNlOovmPnvbXepLh/AV7QxxxqWvbOwEoAIIzEkhRqrbDypHkSKLG2U2GB3vkRmtqcqlrDxNtqTrbooEjBjQa3GgFrm1vhG2oJsKyrmnhvY4h1Asrd9R4Btx7G4+VGMr7BKNEODSimiZaCiKLXorLRUNK0Ogjcx1wjpc0FqOzBQVVo4orGig0AhyldSZJrq1AGuWutS+Wuy1SxdREUYUqEowStYdRGupfJQZKFhoTAo4FHy1Ncs8ty4yURRjzLdABuaVySCotkLHGSQACSdgBcn0ArW/wn5MxEfbY6ZMgMEkUQb47vlu9ugsCPGp7gHKSYZcqxR36tcs7er/oLAedOyk0g7OQnINMi6IPb83Te9Kpc9BceCc4DgUWFVDhiPiNwST1JqnfiRy/CwSZ5kjAI1Y6Fetvap3H8HLYSRohaaIMyhSVLpa5QkdND8/OsmxHHZJSJWZu1GcZWksrAgKQPhGlltsPHWhKbXsGEFLmzU8HNh8FGpDooVAfG97HMcutjbemfFufu0eyRWUDRsyuJN7lcpzC2m4qg8C4FicdmaAjUAuZHNrtewOpJPdO5Nrb06k5ZlwgBaaJStxZcyhio11ksBoelxtSuU2uCihjT5Hs/EEMwllI7xXugjf3UMo08/CmXOHPglBwyMI4lOtiS7EW0YBSAL3Nr9BSMhgk0eZoyVALdlnA6mxDC58/Oq5ztynJhimIEqzRSqGVwCjaADvIdid/OxrY1J/czZHFfagk/Mq3uAzkG9/gB3tcAm+51tVy5E4qJcO6qio6PqF0uG7ynTzzCsnVCen6ferr+GMmTF9mzC0qFQupu47y9LdGHvVJY4pcCLJJvk0GRCrZxr0Jqu828vz4mNZIoHdlYm4sO4RqBcgk3A28Kt+Hlh7bLI40F8p0W/gx/T51ZMLjJBLmCK6MLZhIuVRrqqge2/SoepzSHceLPNOIgZCVdSpHRgQfrTcivTPMvKeGxkffC9p/Ft9RqPX/pWB8zcvPhJmiY5hcgN+ht1qqnzTJ62rRA0OalclBkp7FoJmopelMlFMdbg1MSL1yvRzHQdnTcC0wc9dRezoK1I3IrahC0uI6MI6WxqEAKNlp3HBSwwlLuhlFkflrslSBwlFOHobIOrGAWtd/CnExwKkkgskoCq97KJEJUo+thfcE6X86y8wVf/wAN5wYZIGAYZz3W2IYDS3zpZu0MlRsDIAbdKq/Oa4xQpwSode/mOqjTVRcAnfei4OIxjuSMngh76W/pvcf+Vh6U6xZd176Mw8YJQCPMqxU+wLUvqg9OiJj5hmVP94i7EkZTmkUZr6ECxrMeKYePtXMeoZyx10AO+wIPztWnz8MwO75UbXvTRsCDbfNILH5014Zw+NsUwyYYxKECTLIjSSkrYkgOAhFjrY7rYeCbtssoxSJL8I+GhMLJJoC850FtAI1XS3m1/eqp+I3CJGxblWa2e+W7KFJSM6X8b9PvetcwxigjC2CINbqO6NvD0FV7mzgkmIl7SNSPhXUDUAbjvefXw+dptqHj2QhTyXLoyvB8vzvsVNxck3OvnVo/FnAD9iwQva3Zqco0P7htLDX8g+VSGF4NiI9TGcuqd5oVv0tcyd3U6U85hwGInwv7OkTGSMIygmMgEEDfN4ZwDSQk9fLseajsq6MKwuCgBLPewHXb37wI18LmpjDQKkoUGONwA6gaZmOW3ZyKLjUMQdN7dKuuC5HxoYN2I0ZbiWVe+mUXsFDW1zCxI6elW7h/KmBGWbFQLHKmX/vpIbKV17uRrFbk7j2o3fZrS6KBw3DzN+7VGzB7izAZgV3u5AOtwRq3prV+wGFEOoSRpMoznI73GmkZ0VjfXUeOtTkeJwuYNGvaEDIpgV3UrvYlRkGvifelHllIusUcI6vM4Zh/6cZIPu4qXpXyM83sM5MXh8izTKgClsrSMQVbUEAEaEEG/pWY/iGO0hOKKsqSSokJYWMmVXLyW3C9B43q68Y5gwSlULftmIDAKFAKBy1he3dAGw+I1Ufxdx7vLDE9rorMQNrsQB/8TRuKkl2wKMkrqkZqUopWnmWuMYquwtDErQEU8aKkHSmTA0NyaIWpV1pEpToRg5q6iZa6iLY8EwowmFNVSjZa1Btj+PEgUuuMFRNqOqUrghlNkr+1ii/tAqO7OuC0uiG3ZImYVY+RcWFlYHYhT6Wvr9frVNAqd5Oe2Iyn8yMv2P6Uso0gqVmsYTiCuzL+ZLBlPUEXBHl/ah4jxFYB3yQvjqbeA0qlcOxLQ4nKdcoBUnrGxIy+xFv+WrxiMMMRGc2zDQVClJ0yj8afsyHl49C41kHvcfeoXiMcLajITvpY1Hce4G8Bv8SX38BrvUMZKzwpjxy10XDBc6NkDZY28DlynTTp6U+wX4lzE5DGgsN+/wD/AGrPHW/ptUZLxjK2VFv0uf0FJD6ZW9LHllVeSRsMXORd8zi9gRo7qNffWmfE+KLMdDIlxbSSQ6XB8fI/Os9xmGYxgszWexFtPtUWeHy7K9/AXIpI4IvuQzm1yompJNh75ZGBLEAZ31voLC51qWwXAoA2YRKDVE/DnltjKcRMPg0RfFjux9OnrVw5pONRAcIUHeAJK5jYg97XQa2Gxq+kYrsg5SbomOOQYsQhcFIqNfW9vht+W4sDWf4vgnEJSe3kaSxtYyFhvrYbCn3DcBxGRr4jGPkv8MdkLepUCw9PpV24bwrQAAgC33rkzZ6dY3Z04oaq5Ibct8qiCJZCoeSNWkHUNLbQ6+FtPC9Z/wDiK5bHSAm5RUUnzyhj9WNbzgIbJY1545kxPaYqeT+KVyPTMQPoBXVgwtLZnJkzbNkMVoKWZaLlrp0J7iTCkJFNO1FGy0ygK5kY0ZovZGpMpQZRTai7IizEa6pLIKGtqwbIbJBR/wBnNPEIpUOKi5MsooYphDS64OnSyij9peg5MZRQxbD0T9nqQy13Z1rZqRHfs9O+Fns5UfwNKmOgVdR61m7MkWziQAdW8QVv5MMw+1WbljG5o8hOq1Rlx3aQDXvJ3fdTcfO1vej8ucWMc+Um4Ox8vA/51qKXNlJcxov3FolZSGGlZJxuLsJLfkJ0P8J8PStV4jNdbjYis35miMgYH29aoppSpk1B62hjhZQ2njtQNyw0pLRkCwBt6HUVXsPjGQ2PQ7dR6VonKeKzkMNmH1pmnjlfybZTjXwH4/ggmHjXqLD6VDcPw5J+g/U1YubJNEX1P6VALism29vkK5snbOjF9qL5y/HFAvea7fwjUj1tUviJ+0FhZV6liBWWxcWmGiWXztt6U6RSVEkhMrF1UBmJ+I9L/O3lU5SeupRY1ezNZwmBAt7GrBgsIAoqE5Sw1sPEvSxI8lJJHpoRVkxWIWKNpHNlRSxO+g8B1PlVvp8Ea2OPPld6jTjWNEMEsl/hjdvkDavNb33rROYeY3lw07uCDKbBT+RSQFU+YW/uzVn6kV045qVtf0TljceGNy1BenLxg0l2NV2QmrC0BoxSimjsLqEJohNCxohNMhWjia6i0FawCgJo1zTlIxRigrns6tRsDSqSUfIKHs61o2rDpLShpER0axocDcoPQCii9CL1qNYwaZkZ1Gx71G4di+9r7HwNH4rHbI/sfc/586jR3Xy9b0Ek0G64NPwOPzQgHoLVAcW6014ZjyEtSPEcZpXO+ZFlwiHxWEDt+tXrlrDiKPO2igdar3AMB2r52+EdKU5r4g5/dQCwFhe438r+Hyro7pEG6thuP8XDOXJsBoL9B0phgZIHIz4lUv4q1vdiLCoyVgBlZs1h3juD6nakWwEbC4DIemtx8jqKCxx/kM8kv4lp4tjsNg+4t8RKQCov+7F9iWG/ovzFPeRsDLicSs+JbSPvJGBlRL7WXx+viaqPDMPHGRsW/iPT+nwq9csY8Rq7X1/0NRytQVRX7K44ynzJ/o0vH46SMRiHLlDKHBUkmOxFktsRodd7Wpbi8rYzh8qxErIQCPEFXVrfSqm/HMwSx9aQ4XxqSGUMNUzDMPFWIDe9tfahjzPp9Czwe67KxxiNo8KI2FjnVSPAqCT9bVWiKvH4iraYJ0zOw89hf6GqgVro+l8cash9S9sljXMaDOaeLEKK0Aro2RHVjcSUDGjtFRWjrUgWxIikyKXMdEMdMKxK1dR8ldRAOVQ0fsjTmJKcIK5nI61AYpEaU7E0/AFDYUmw6gR/ZGjrEafqgo2QVtg6DZIqHsKXIot6A3CG3EcLeMetqgHw/wC9v/J9RpVqE63WNzZZLrfwY2yn5/eofieHMbkMPI0qbi6+TUmrG0b2FM5cRc36dKVlcW38qjW00PhVMcPdk8s/gufLeKHZnxuaqGMmHaMWvmDG3gKc8Jx2RrX0P3/z7UOI4d2s6gbMe8fAbn6aU8fGfJKXlDgd8K4ceyOJkBY2LRg6gfzW8ajZi1ib3G4NaGmHGTJbS1reAttWe4yB4zopIBI8mHiPPQ0Iy2YzVIRw8uoqy8MluLf5cVVAQCCNjU5wmTW3j9/9f7VP6iNxst9NLmi04Am4W/n+n9qsvDsLcr6j7iqRwlmOMijOxLEeYKG3228Qa0rCgLl8bgD13/Q1wyg4SS+Tr9RST/BWOenDYoj+FFHubk/eq72C065jnL4mVr/nIHovd/Soxga9OEPFcnmSnz0Omw6nY0i+EI60VI23FGZm2NNTXuC0+0IFaHSj0BSmEChRRWSj5aDLQCJZRXUYpXVjUPUWlVWkklpUMK52daFAtdRozS1gaFjUILRyaMyAa0Ca7UTdBbV1qXWEmllwDeFawMgOYU/dX8CKHg/E1xafs0xAmUWRj/xVHQn+MfWnnGYxkaI/FppbaxvrWfy3V9CQVOhGhBB3FUUFNURlNwkmTeP4ayFo20zG6n+a3wnwv96ioDffpV24VjBjYDnAMqWEg/jHRvX+1VXieF7LtB4uov5ZSf8APShim7cJdgywVKcehizVYOXJczAnoLVWi2lTXKTfvGHkD8zVcq8bJ4peVF6EulVjjeNV/wB2utvDy8P7094nITZAbDdv0FQnFE/dNYWAYIx2G4Bt41ywds6pRqNkLK23+daeYDFWYGo2V7nTYaD0pWCutwTVM5FkalaNHwKKuMwsv5X0v/UDb6t9asPBMW7SSiVcpgXbxa2XN6WDH3qo8Xmy4bBsBY9mp89CLH3terzxSdOzeUWzPCga3Q+B8+9Xn6vhf2v8P/p3OXb/AGUGU3Yt4kn5mi07dlHSiCceFd9/g4q/IMOIApLES36UMjA7CkGaso82CU+KCZ6VjkFqQK0LxMNwRTuKEUmKlqCm5NBmraG9QcWrqbdqa6hoxvUQ7Q0shrkjpdY65+DqSYKGlaBCBThWFKx0NlU3BI0rsZiOzGYAbe1J4jjkSHLqfQafOobjXGg40W1vE/oKKTb6FbSXZP8ALnGkZjHM4AtmDnQelWLDcTw+8Z7SxtcbfX+1ZNhMRnBW9mvv0tUrgMa0TAx7DcHY07x0SWS+y98ZCTsJMgQop2/Np+a+9ZtzJw/K5kA0bvf3/v8AOp+Pi0jnvH5aClGRZIsp6WPy0P0vSSbxtMdRU00VflLGmLFRm+jns28w2g+tqsfPeCCpn2uQPWx0+5+dVIQ9lMAf+HKpJ/lDA3+n1p/zXxv9pdSAQqg6eZO59gKtKO01JEFLWDiyERSTYbmpvgDZO2tbMoGvTremnAkHaAnp+tx/am0OIKmUfxBh9aaXlcRYeNSJziXGkLJlswOUsfQ7fSojiHFnlBUmy5ico9ep69KYU7wmCMoYJ8Sgtl6sBqbedqyxxhyF5JT4GqineDiLMFG7EL8zb9a7h2FzuF8SPuP71J8Ni7LFxK4+GWIsPLMpP0oymugRg6s0PnPg1hCAO6iC/kqA6fYe9PsVgMuAyswDs92JO5F7ge61YedYx+4Xo+IhU+mbOR75RTPmHAxYh8Pgy+Vsry2A1bKQv3LVwYrtL9nZNqrM5Xaut1rRRw7h2Et2jK79cxzEe1RHNHHMHOmSKB8w+BwAgHtuR7V27V2cul/aQfCsDHInaFr+QNO+YODxRQCZXF9O7e96rmG5MxzsWgDKram5yD2vvQNgnX93IWLLoQxNxU4xltttwPKUdddeRphuPxxSd5cwq0YXmLDvC4yZnYWFxoKrDcJjJuRTqKAKLAWp5YoylsxI5ZRjqJMtEIpwwpJlq9kKErV1GJoKwCUVqVV6YCehOK9K4qPSskQRTLi+PyrkXc7nwFJPjAKiJuIg5i+lhp4+lNFWxJSpcHK/dIIuLH/BUFJLfx9zUjhMYJAVtY2NvOmuB4eZSbEALuTsKuuOzmfPQngnGax0vsfOpT9ttpoQPnUVioY1uA1zTnCYPtrLHuLliOgrOuzRvod43H6WTQEak7+YqyJhmSOOYAmKQCzbgMALoT0PX0NRON4EghVFzPKV7Rnucsa9F8CTWicD4ZNhsJh5MqzQYiCJpEYExscux/hcdGGtSklNFU3B8mcccwwJEu4tle29vH2qFxmDZTsbG2o1B03FavjuV4prnByZWP8A4acgN6RSfDJ6GxqocQwksB7OWJ0I/Kykf4KEXKCoMlCfNla4YrK17WHWi4/CNnLAXBN9POpGQre+1EacU2zuxdFrRCip3lDDE4hZAbBQ2/jlItRYxGT3lBqa4bLCthYL6frQyZPGg48XNheHcGaOYW2BLKfEA2t62sfapFuWXxGMLtmVCLk22yr4+1S2F4lF1INSkfGg3cjUknTQfrtXHtNytHW4w1pinE+Z0xkqRQqWWGUOXAJzZE7oXzJJ9hVC5h5klj4gs4bvRxZB4DNmuP8A3fSr7wfhc3eihCQrYhpCbHvDXL1J1PhWZcwYXLipiqEqsmQO2wCgC5+9dGOGstn8HPOScdURq8QkzF85zE3JOtya1z8PuK4Y4USMFM4LBlsC2h0bXYWtVMw/JK4gQrBiAZ5dQmUZQoOrE9LV0PDJMBiNFGIjjcn9oUMqBstmUeIB08NKdzj2uxNJdPo0tuc475Ftm1+K4GnppUFzHxOOcqO1jbqVQAOP1NUc4TGzh+1xIUFwAl1BbMdApG1NcFikwEhDxF3sQRmylW6E+PjQbb6dv4CopdqkWGfh7rrlJG4NunjbpTR6nuA8+8PXV8JIzkZdMpuL6ak3prxt1ldp4ouzQ/kGy/8AWmx5JPiSFyY0uYkM1ENKsKTZauQClRXUBFdRAMTiKSkxVMGnNJNJUFE6HMeibMbUVoFPxe2t6b4du9TuYDTfyotV0BO+xBY1Jsumh2vSuEwqohIILswUKToL/mI6iio1vynX50hPHnNwLChz0G12PoJYInu7Bj1KgH28qbGVXlIwuZM5OhI+Ea9KTw+BQ90d5/zDXuevSl4eEgnVsmn5RmN+mpIo3FGqTJTg3C1lzCbGmEAG4a1z6C9b/wDhnio34bh4gQyopiubEMUYrqPPQ+9ebIeEOWs0qqSf6tNNTrpvtvV7/DvmKThkjQTo7QMbuLG6sBpInjpuOot4VoOn2LNWujbOI8q4aUHuZT4r/Y6VWOY+WmSPK+KiaLouIOUD0ZrgHzFqmcb/AL7EJsHiH1W4McpynytfQ1lvMHFMfC5jfETqR0dnF/noapJIlGyu8W4VhVcoZGUjqkiSofRu9f51Fy8CQ95MSlv5gt/kD+lL4qeRyS7KSepC3+1NDEfEVOvhlk/lCsXL19f2qAe3/wCqew8CRQWOKU2F7Iq/ck1GCJvEVJ4HDnKSSLH/AAaUrTfuMnFewSKWNToHb+q/2Fh9KuXJvEsIG/3iPEZrjLkQFPe2t6qmD4piI+6hT3RT+lOsVzrjsOFkBjtexyooYaaa+H+lHpgfKNix+NgjjzxYds8nwtIpVix20bUnyrD8U5jaUYyCcRyOXYm4WzMbd5dB6Xqdn5yw/EoRh8VM8EgbMC9gjEG65ZUW8ZGmpUjSoQc6y4WRsOXXGQqRYyE3KkAlCQSLi9iRfUb2pJbS6X+hoJQ7ZIf7DwhwzY3AY54poRmWJ33FiSoO4O4qN4T+JmLhw6YcRxyIgZSJFzKyHZSPI7GphOwxCriYsGsCozd5mUmxQZVkCgZgpvZ2FyDqTRMfhiEBWNFWay93L2TsBs7WtG97WBIv4UimumrKODfKZC8r8w4gTrK8CzLe9mUBR0GXoAKmOOcAOLxEmImVQZQMqxE3SwsLKN6h/wDbUQXsMTAwdSFcAhCo1uVHytSuEx0BXsonlWS2aKRCxKSA6EjYgqbH0vW8r4VG8a5dkhw7gGHjyExyBluSSCcw03ttY3F6l1QHOqElRcjS4At1a9N8RjWZjIe65NyUuoJ3PXxp3B8JNiCQb2JsdL94GhUrthuNUkV1hRGFKtSMo611pnGxNhQUUmhphSqOCKTDUV3Y70QA0KGsdQyWanhltoRcVGUvDiPyn2rNGsfGMNsfbwoh0Plr06USNqN+1kHvAMPrS0NYvFxgRIUEYGY3v1IGmvypnh+I3lQv8GYZvSnMLRMbk2Ou4FtvvelH4UzL3SCS177i1vrSpRXsM3JrsecKj7SyGQLexAULmII/MWvr/pTrjcIw4VCTmzKP3kmZwCmYgLfuqAV6bmof/s1LYHMR4d0j3vRZeBNe7Pf+Ym/1oaq+xtnXRPcP5uOFVxBZc2hIZwT56EC/nam+L5pmlytiWklsot2jMy5ehBvdT5jeoFcHGrDOSRcX8bdateHx0agGFxYDbb2pcj1XCsbGtnb4GeNx+G/ZnMRZpTIGiuDdULMDHJckGyhDm8W8jUVFxNdL++grQIeF4LGQMwaOLEbi9lWQgElT4nunvb6j0qmycPwy3LRtuNjpbqNeuv0oRknHlMMovbiiaWPCzwO0PaLOCpQBbxkWAfMemt9R5b0vw/lHGyr+5COSbW1AHmWtl+tUjEzZGtCSFGg/iGoNgdyL1YuXZ8c5EXbyouYZgXsbEAkhCQW0sdKzTirvgCqTquSV4Pi48NinwmOVGyP2clrMNt1bTxHgaiOdFhw2Ly4WYyQuiyJmYv2d73Q33ta9zrrUmvKELSvIzySBgWzK97HoToD0/wA3p3LyhgjoQQCF1znS1s1nJttrY2326CanjT/so4zf6D8s8yYGVOwx6I0ZGRrjVdyrow1XY3trtS8/BsGjHIscqHKYnIUMU6A3Op00bS5HtTPDcp4aNmXs2J/nZGy21BsVYG5sOlwQalcSmgKpoLC3aZVOWw7qqp+Wg8jU5tVUCkE7uZAcx8wKqvBZlzrYm9rjKAPh0O3pVb4LzTNEJI2USxSo0bo17MGUgWI2Ybg+Iq7YrhqNcFHK66EC1ibgju3Ww00+dN14bBGCbKmt9L2bwvfqPU1TG4pU0TyJt2mMeKYJ8cMPJLGEMUCxEgd6QKTZpCBvb9aeYHgMUHwlgStwbBlJ/rHT2oJuLRrone8LKNDcHQn0pnJjXkNh8l/U0/m/widwX5ZJYnFDe+ZiAAQbW6G9gL3+fnTjEYjLARsWBA99zUC8oQZjYkf8o/v/AJvSMnESwzudKeMBZTFibAsdhqT0H9qEAlc9rr/ENR8xtVcxvG2WQPC52sR03qWwPM2HyB8jQ4hWBYoM0WITZo5EBAVuoexPSnk5rpE4qDXLFiRXUbjGOiaVpETsY31WNjcroLj53+ddT2JqyoIt65k8Df1pBXIoO0Nag2g5NARQI1zrShFEHZ0cxGm4pQyhuvt1pFqTIrAfAs9ckjLsSPQkUh2hpUUaAPMPxSVDcOfnT4cxMfjjVvMEg1CmiXpdENuycfiMD/Ejj+kg/rRBHgz/AMaVD/Rp9KhzQVtQ7ss+DhwKEE4lmIOlwwtfe2gHzqTM2CY37db6am/Ta58b+VUWgpXjv3CslGi4afDrdhJGb76+BuDr1vUinFIgATlYKbgs+gvvYnb0GmprKhQsKR4Ex1naNLPMeGVswZAdTprYne2uo1P0pvNzXhrEBm1/hU2+tZ4gpQCt6EUb15MvD85Jp3XNrAWAU6Cwvr9qZyc2vr2cYW+9yTfzIFtarUKUre3T7+dH0oL2B6s37kq/G52Fi530t0vuAdwPKgjikc3OY+bH9TTOGcjaw9BQ4riLqtwfnTa10ByvtkskQG5v6bfM0tLxiJUyRDO56DYerf8AWq7g7zH94zEeANh8hVlwmFVRZRag18hT+BnDhGc5pT5hRsP705nwgIIJUepC/K9PgKI9awNfJW5uAgm4Pyo0HB1TvHW1TzUm4p7EoqXGMWxewJAAta5Hv9qGrDLh1J1UUFG0Dk//2Q==" class="card-img-top">
+          <div class="card-body">
+            <h5>Chocolate</h5>
+            <p class="small text-muted">Panas / Dingin</p>
+            <button class="btn btn-primary btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-product="Chocolate">Beli</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col" data-aos="fade-down">
+        <div class="card card-product">
+          <span class="badge bg-success position-absolute top-0 end-0 m-2">BEST</span>
+          <img src="https://www.umami.recipes/api/image/recipes/8YJkL4JmvZySv0m6WivL/images/Hni7xQZHYfXw5iSCp53VGI" class="card-img-top">
+          <div class="card-body">
+            <h5>Matcha</h5>
+            <p class="small text-muted">Panas / Dingin</p>
+            <button class="btn btn-primary btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-product="Matcha">Beli</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col"data-aos="fade-up">
+        <div class="card card-product">
+          <span class="badge bg-success position-absolute top-0 end-0 m-2">BEST</span>
+          <img src="https://img.freepik.com/free-photo/american-shrimp-fried-rice-served-with-chili-fish-sauce-thai-food_1150-26576.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5>Nasi Goreng</h5>
+            <button class="btn btn-primary btn-sm mt-2"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-product="Nasi Goreng">Beli</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<!-- TOAST -->
+<button class="btn btn-primary mx-2" id="liveToastBtn" data-aos="fade-right">NO meja</button>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="liveToast" class="toast">
+    <div class="toast-header">
+      <strong class="me-auto">NO meja anda</strong>
+      <small>20 menit</small>
+      <button class="btn-close" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">15</div>
+  </div>
+</div>
+
+
+<!-- MODAL DETAIL -->
+<div class="modal fade" id="detailModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle">Detail Pesanan</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p class="price" id="modalPrice"></p>
+
+        <input class="form-control mb-2" id="buyerName" placeholder="Nama">
+        <input class="form-control mb-2" id="buyerAddr" placeholder="Alamat">
+
+        <div class="d-flex gap-2 mt-3">
+          <button class="btn btn-primary w-100"
+            data-bs-dismiss="modal"
+            data-bs-toggle="modal"
+            data-bs-target="#successModal">
+            Konfirmasi & Bayar
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MODAL SUKSES -->
+<div class="modal fade" id="successModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center">
+
+      <div class="modal-header">
+        <h5 class="modal-title">✅ Pesanan Berhasil</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>
+          Pesanan kamu berhasil diterima.<br>
+          Kami akan menghubungi untuk pembayaran.
+        </p>
+      </div>
+
+      <div class="modal-footer justify-content-center">
+        <button class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!--footer-->
+    <footer class="bg-black text-light pt-4 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">CoffeeShop</h5>
+        <p class="small text-secondary">
+          Menyajikan kopi terbaik dengan cita rasa khas dan kualitas premium.
+        </p>
+      </div>
+
+      
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Open</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-secondary">senin-kamis 08.00-12.00</a></li>
+          <li><a href="#" class="text-decoration-none text-secondary">jumat-minggu 13.00-03.00</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Kontak</h6>
+        <p class="small text-secondary mb-1">Alexa Pasha Danendra</p>
+         <p class="small text-secondary mb-1">NIM:2025230008</p>
+        <p class="small text-secondary mb-1">📍 Bekasi, Tambun Selatan</p>
+        <p class="small text-secondary mb-1">📞 0812-7139-4135</p>
+        <p class="small text-secondary">✉ info@coffeeshop.com</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center pb-3 small text-secondary">
+      © 2026 maca coffe shop. selamat menikmati.
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+<script>
+
+const toastTrigger = document.getElementById('liveToastBtn')
+const toastLive = document.getElementById('liveToast')
+if (toastTrigger) {
+  const toast = bootstrap.Toast.getOrCreateInstance(toastLive)
+  toastTrigger.addEventListener('click', () => toast.show())
+}
+
+const priceMap = {
+  "Americano": "Rp 25.000 – 35.000",
+  "Chocolate": "Rp 30.000 – 45.000",
+  "Matcha": "Rp 15.000 – 30.000",
+  "Nasi Goreng": "Rp 60.000"
+};
+
+document.getElementById('detailModal').addEventListener('show.bs.modal', function(e){
+  const product = e.relatedTarget.getAttribute('data-product');
+  document.getElementById('modalTitle').textContent = product;
+  document.getElementById('modalPrice').textContent = priceMap[product];
+});
+</script>
+
+
+
+<script>
+  AOS.init({
+    once:true,
+    duration:2000,
+  });
+ </script> 
+
+</body>
+</html>
